@@ -1,0 +1,103 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>People Counter with ESP32 and Sensors · Ahmad Mohammad</title>
+<meta name="description" content="A small device that counts how many people walk in and out over a line. An ESP32 reads the sensors, and a Python program shows the data live and keeps the count.">
+<meta name="author" content="Ahmad Mohammad">
+<link rel="canonical" href="https://a22bst.github.io/projects/people-counter.html">
+<link rel="alternate" hreflang="en" href="https://a22bst.github.io/projects/people-counter.html">
+<link rel="alternate" hreflang="da" href="https://a22bst.github.io/da/projects/people-counter.html">
+<link rel="alternate" hreflang="x-default" href="https://a22bst.github.io/projects/people-counter.html">
+<meta property="og:locale" content="en_GB">
+<meta property="og:title" content="People Counter with ESP32 and Sensors · Ahmad Mohammad">
+<meta property="og:description" content="A small device that counts how many people walk in and out over a line. An ESP32 reads the sensors, and a Python program shows the data live and keeps the count.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://a22bst.github.io/projects/people-counter.html">
+<meta property="og:image" content="https://a22bst.github.io/assets/img/og-card.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Ahmad Mohammad, mechatronics engineer: a drone on three self-levelling landing legs.">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="color-scheme" content="light dark">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect x='1.5' y='1.5' width='29' height='29' fill='%23fbfcfc' stroke='%232b5f7a' stroke-width='3'/%3E%3Cpath d='M1.5 21.5h29M20.5 21.5v9' stroke='%232b5f7a' stroke-width='2'/%3E%3Ctext x='4.5' y='17' font-family='monospace' font-weight='700' font-size='12' fill='%232b5f7a'%3EAM%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inconsolata:wght@400;700&family=Source+Sans+3:ital,wght@0,400;0,600;0,700;0,800;1,400&display=swap">
+<link rel="stylesheet" href="../assets/css/style.css">
+<script>try{var t=localStorage.getItem('theme');if(t==='dark'||t==='light')document.documentElement.setAttribute('data-theme',t)}catch(e){}</script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="topbar">
+  <a class="mark" href="../index.html"><svg viewBox="0 0 32 32" aria-hidden="true"><rect x="1" y="1" width="30" height="30" fill="none" stroke="currentColor" stroke-width="2"/><path d="M1 22h30M21 22v9" stroke="currentColor" stroke-width="1.5"/><text x="4" y="17" font-family="Inconsolata, monospace" font-weight="700" font-size="12.5" fill="currentColor">AM</text></svg><span>Ahmad Mohammad</span></a>
+  <nav class="topnav" aria-label="Main">
+    <a href="../index.html#projects">Projects</a>
+    <a href="../index.html#experience">Experience</a>
+    <a href="../index.html#skills">Skills</a>
+    <a href="../index.html#contact">Contact</a>
+    <a class="lang-switch" href="../da/projects/people-counter.html" hreflang="da" lang="da">DA</a>
+    <button class="theme-btn" type="button" data-theme-toggle aria-label="Switch colour theme">Dark</button>
+  </nav>
+</header>
+<main id="main" class="sheet">
+<div class="zones zones-top" aria-hidden="true"><span>1</span><span>2</span><span>3</span><span>4</span><span>5</span><span>6</span><span>7</span><span>8</span></div><div class="zones zones-side" aria-hidden="true"><span>A</span><span>B</span><span>C</span><span>D</span><span>E</span><span>F</span></div>
+
+<div class="crumbs"><a href="../index.html#projects">&larr; All projects</a><span>Sheet 07 of 08</span></div>
+<header class="p-head">
+  <div>
+    <p class="eyebrow">Personal project &middot; since July 2025 &middot; in progress</p>
+    <h1>People Counter with ESP32 and Sensors</h1>
+    <p class="lead">A small device that counts how many people walk in and out over a line. An ESP32 reads the sensors, and a Python program shows the data live and keeps the count.</p>
+  </div>
+  <dl class="spec"><div><dt>Context</dt><dd>Personal project</dd></div><div><dt>Team</dt><dd>Own project</dd></div><div><dt>My role</dt><dd>Concept, sensors, ESP32 and Python</dd></div><div><dt>Tools</dt><dd>ESP32, time-of-flight sensor, 60 GHz radar, UART, MQTT, Python</dd></div></dl>
+</header>
+<dl class="numbers"><div><dt>8 &times; 8</dt><dd>measuring zones in the time-of-flight sensor</dd></div><div><dt>60 GHz</dt><dd>radar that follows up to five people</dd></div><div><dt>10+</dt><dd>versions of the Python program</dd></div></dl>
+
+<section class="section">
+  <h2 class="label">How it works</h2>
+  <div class="split">
+    <div class="prose"><ul><li>A time-of-flight sensor with 8 &times; 8 zones registers a person crossing a line and tells in from out.</li><li>A 60 GHz radar was added later. The program finds each message in the radar's binary data, checks length and checksum, and sorts targets by distance, speed and signal strength.</li><li>The ESP32 sends the measurements to a computer over a serial connection or MQTT.</li><li>Python shows a live heat map, counts, and logs to CSV. The counting is separate from the display, so it can be tested on its own.</li></ul></div>
+    <figure class="plate"><div class="img">
+<svg class="diagram" viewBox="0 0 640 260" role="img" aria-labelledby="pc-t">
+  <title id="pc-t">Diagram: a time-of-flight sensor and a radar are read by an ESP32, which sends data to a Python program with live view, counting and logging.</title>
+  <defs><marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path class="arrow" d="M0 0L10 5L0 10z"/></marker></defs>
+  <rect class="box" x="16" y="30" width="180" height="70"/><text x="30" y="60">Time-of-flight</text><text class="sub" x="30" y="80">8 x 8 zones</text>
+  <rect class="box" x="16" y="160" width="180" height="70"/><text x="30" y="190">Radar</text><text class="sub" x="30" y="210">60 GHz, UART</text>
+  <rect class="box hl" x="256" y="95" width="130" height="70"/><text x="270" y="125">ESP32</text><text class="sub" x="270" y="145">reads and sends</text>
+  <rect class="box" x="452" y="95" width="172" height="70"/><text x="466" y="125">Python</text><text class="sub" x="466" y="145">live view, count, CSV</text>
+  <path class="wire" d="M196 65H226V115H254" marker-end="url(#ar)"/><path class="wire" d="M196 195H226V145H254" marker-end="url(#ar)"/>
+  <path class="wire" d="M386 130H450" marker-end="url(#ar)"/><text class="sub" x="392" y="84">serial / MQTT</text>
+</svg></div>
+<figcaption><b>FIG. 01</b> The signal path, drawn for this page.</figcaption></figure>
+  </div>
+</section>
+
+<section class="section">
+  <h2 class="label">My part</h2>
+  <div class="mypart">
+    <span class="eyebrow">What I did</span>
+    <ul><li>Chose the sensors and built the system up module by module: sensor, communication, counting and display.</li><li>Got the radar to respond by testing baud rates, pins and reset one at a time.</li><li>Wrote an 11-page build guide with a parts list. The parts cost about DKK 280&ndash;390.</li></ul>
+  </div>
+</section>
+
+<section class="section">
+  <h2 class="label">Next step</h2>
+  <div class="prose"><p>The modules have been tested one by one. Next comes a test of the complete device and how accurately it counts.</p></div>
+</section>
+
+<aside class="sheet-contact" aria-label="Contact"><span class="k">Questions about this project?</span><a href="mailto:ahmadm226@gmail.com">ahmadm226@gmail.com</a><a href="https://www.linkedin.com/in/ahmad-mohammad-ab4880295/" rel="noopener">LinkedIn</a></aside>
+<nav class="pager" aria-label="Other sheets"><a href="firstrider.html"><span>&larr; Sheet 06</span>FirstRider trailer</a><a class="next" href="angle-bracket.html"><span>Sheet 08 &rarr;</span>Angle bracket</a></nav>
+<footer class="titleblock" aria-label="Sheet information">
+  <div><span>Title</span><b>People Counter with ESP32 and Sensors</b></div>
+  <div><span>Drawn by</span><b>A. Mohammad</b></div>
+  <div><span>Sheet</span><b>07 of 08</b></div>
+  <div><span>Scale</span><b>NTS</b></div>
+  <div><span>Rev</span><b>A</b></div>
+</footer>
+
+</main>
+<script src="../assets/js/site.js" defer></script>
+</body>
+</html>

@@ -8,7 +8,7 @@
   --sheet: #fbfcfc;
   --ink: #172126;
   --soft: #55646b;
-  --faint: #8a979d;
+  --faint: #64737a;
   --accent: #2b5f7a;
   --accent-ink: #ffffff;
   --rule: #c6cfd3;
@@ -32,14 +32,14 @@
 @media (prefers-color-scheme: dark) {
   :root:not([data-theme="light"]) {
     --table: #0d1316; --grid: rgba(134, 186, 211, 0.05); --grid-major: rgba(134, 186, 211, 0.09);
-    --sheet: #141c20; --ink: #e3e9eb; --soft: #9fadb3; --faint: #6f7f86;
+    --sheet: #141c20; --ink: #e3e9eb; --soft: #9fadb3; --faint: #8b9aa1;
     --accent: #86bad3; --accent-ink: #0d1316; --rule: #2d3a40; --tint: #1b2a32; --plate: #10171a;
     color-scheme: dark;
   }
 }
 :root[data-theme="dark"] {
   --table: #0d1316; --grid: rgba(134, 186, 211, 0.05); --grid-major: rgba(134, 186, 211, 0.09);
-  --sheet: #141c20; --ink: #e3e9eb; --soft: #9fadb3; --faint: #6f7f86;
+  --sheet: #141c20; --ink: #e3e9eb; --soft: #9fadb3; --faint: #8b9aa1;
   --accent: #86bad3; --accent-ink: #0d1316; --rule: #2d3a40; --tint: #1b2a32; --plate: #10171a;
   color-scheme: dark;
 }
@@ -386,3 +386,48 @@ a.img:hover img { outline: 1px solid var(--accent); outline-offset: 2px; }
   padding: 3px 9px; cursor: pointer; border-radius: 2px; text-decoration: none;
 }
 .topnav .lang-switch:hover { color: var(--accent); border-color: var(--accent); }
+
+/* ---------- forslag 28-12-2026 ---------- */
+/* De vigtigste fakta lige under introen. */
+.facts { grid-column: 1 / -1; display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); margin: 0; border-top: 1px solid var(--accent); }
+.facts div { padding: 12px 16px 0 0; min-width: 0; }
+.facts dt { font-family: var(--font-mono); font-size: 0.78rem; font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase; color: var(--accent); }
+.facts dd { margin: 2px 0 0; font-size: 0.97rem; line-height: 1.45; }
+.row .more a { display: inline-block; padding: 4px 0; }
+@media (max-width: 900px) {
+  .facts { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .hero .facts { order: 1; }
+  .hero figure { order: 2; }
+}
+@media (max-width: 640px) {
+  html { scroll-padding-top: 104px; }
+  /* Topbar i to rækker: navn + knapper, derunder menuen. */
+  .topbar { gap: 2px 10px; padding: 8px 0 4px; }
+  .topnav { display: contents; }
+  .mark { order: 1; margin-right: auto; }
+  .topnav .lang-switch { order: 2; }
+  .theme-btn { order: 3; }
+  .topbar::before { content: ""; order: 4; flex-basis: 100%; height: 0; }
+  .topnav a:not(.lang-switch) { order: 5; padding: 7px 0; margin-right: 8px; }
+  .topnav .lang-switch, .theme-btn { padding: 5px 10px; }
+  .lead { font-size: 1.12rem; }
+  .hero .btn { padding: 11px 11px; font-size: 0.82rem; letter-spacing: 0.02em; }
+  .facts { grid-template-columns: minmax(0, 1fr); }
+  .facts div { display: grid; grid-template-columns: 96px minmax(0, 1fr); gap: 10px; padding: 8px 0; border-bottom: 1px solid var(--rule); }
+  .facts dt { padding-top: 3px; }
+  .facts dd { margin: 0; }
+  /* Projektkort: billede til venstre, så listen fylder under det halve. */
+  .plate .img:has(> .diagram) { overflow-x: auto; justify-content: flex-start; }
+  .plate .diagram { min-width: 540px; }
+  .cards { gap: 10px; }
+  .card { display: grid; grid-template-columns: 104px minmax(0, 1fr); }
+  .card .thumb { aspect-ratio: auto; border-bottom: 0; border-right: 1px solid var(--rule); }
+  .card .thumb img { padding: 6px; }
+  .card .thumb.cover img { padding: 0; }
+  .card .body { padding: 11px 14px 12px; gap: 5px; }
+  .card .kind, .card .tags { display: none; }
+  .card p { font-size: 0.94rem; line-height: 1.45; }
+  /* Styklisten: fag, kursus og hold på én linje. */
+  .parts td:nth-child(3), .parts td:nth-child(4), .parts td:nth-child(5) { display: inline-block; margin-right: 12px; font-size: 0.86rem; color: var(--soft); }
+  .parts td:nth-child(3)::before, .parts td:nth-child(4)::before, .parts td:nth-child(6)::before { content: none; }
+}

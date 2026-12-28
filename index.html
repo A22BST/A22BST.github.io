@@ -34,7 +34,7 @@
 <header class="topbar">
   <a class="mark" href="index.html"><svg viewBox="0 0 32 32" aria-hidden="true"><rect x="1" y="1" width="30" height="30" fill="none" stroke="currentColor" stroke-width="2"/><path d="M1 22h30M21 22v9" stroke="currentColor" stroke-width="1.5"/><text x="4" y="17" font-family="Inconsolata, monospace" font-weight="700" font-size="12.5" fill="currentColor">AM</text></svg><span>Ahmad Mohammad</span></a>
   <nav class="topnav" aria-label="Main">
-    <a href="index.html#work">Work</a>
+    <a href="index.html#projects">Projects</a>
     <a href="index.html#experience">Experience</a>
     <a href="index.html#skills">Skills</a>
     <a href="index.html#contact">Contact</a>
@@ -50,10 +50,10 @@
     <p class="eyebrow">Mechatronics / Mechanical Engineering &middot; BEng, DTU</p>
     <h1 id="name">Ahmad Mohammad</h1>
     <p class="lead">I work on the whole physical system: mechanics, sensors, motors, electronics and the firmware that makes them one machine. I like finding a problem, working out a solution and getting it to run on real hardware.</p>
-    <p class="avail">Open to roles in mechatronics, robotics, test and R&amp;D &middot; Copenhagen, Zealand, Malm&ouml; &middot; available now</p>
+    <p class="avail">Open to student jobs and engineering roles in mechanical design, automation, robotics, test and R&amp;D &middot; Copenhagen, Zealand, Malm&ouml; &middot; can start now</p>
     <div class="cta">
       <a class="btn primary" href="#work">See the work</a>
-      <a class="btn" href="https://www.linkedin.com/in/ahmad-mohammad-ab4880295/" rel="noopener">LinkedIn</a>
+      <a class="btn" href="mailto:ahmadm226@gmail.com">Write an email</a>
     </div>
     <p class="contact-line"><span id="email-text">ahmadm226@gmail.com</span><button class="copy" type="button" data-copy="ahmadm226@gmail.com" aria-controls="email-text">Copy email</button><a href="https://www.linkedin.com/in/ahmad-mohammad-ab4880295/" rel="noopener">LinkedIn</a><span>Copenhagen area, Denmark</span></p>
   </div>
@@ -61,6 +61,7 @@
     <div class="img"><img src="assets/img/thesis/x650-hero.webp" srcset="assets/img/thesis/x650-hero-sm.webp 720w, assets/img/thesis/x650-hero.webp 1122w" sizes="(max-width: 900px) 100vw, 520px" width="1122" height="1028" alt="Holybro X650 quadcopter standing on three white and black telescopic landing legs." fetchpriority="high" decoding="async"></div>
     <figcaption><b>FIG. 01</b> Bachelor thesis: self-levelling landing gear on a Holybro X650.</figcaption>
   </figure>
+<dl class="facts"><div><dt>Experience</dt><dd>R&amp;D internship at COBOD: PLC, sensors, testing and mechanical design</dd></div><div><dt>Tools</dt><dd>SolidWorks, Fusion 360, Omron PLC, ESP32, KiCad, Python</dd></div><div><dt>Education</dt><dd>BEng Mechanical Engineering, DTU. Starting the MSc in Autonomous Systems in February 2027</dd></div><div><dt>Languages</dt><dd>Danish (native), English and Arabic (fluent)</dd></div></dl>
 </section>
 
 <section class="section" id="work">
@@ -71,7 +72,7 @@
       <h2>Terrain-Adaptive Landing Gear for a VTOL Drone</h2>
       <div class="prose">
         <p>A drone that lands on a slope or on rocks ends up tilted. We built landing gear with three legs that extend until each foot touches the ground, so the drone settles level.</p>
-        <p>One small motor per leg turns three nested 3D-printed screws, and a time-of-flight sensor decides whether the legs need to deploy. I owned the mechatronics: electronics, ESP32 firmware, a custom KiCad board and a PX4/Gazebo simulation.</p>
+        <p>We took the landing gear from idea to built prototype and tested it on five kinds of terrain. I had the overview of how mechanics, electronics and software had to fit together. My own work was mainly the electronics, the ESP32 firmware, the KiCad board, the PX4/Gazebo simulation and the assembly of the drone.</p>
       </div>
       <a class="btn" href="projects/landing-gear.html">Open sheet 01</a>
     </div>
@@ -100,7 +101,7 @@
       <div>
         <h3>Mechatronics Engineer Intern</h3>
         <p class="org">COBOD International A/S &middot; R&amp;D &middot; large 3D printers for concrete</p>
-        <ul><li>Built PLC-based pressure and flow monitoring for the printers' dosing line on an Omron NX102 with IO-Link and turbine flow sensors. My test protocol showed the pump delivering about 35&nbsp;L/h at a 60&nbsp;L/h setting.</li><li>Developed an electronics-free, retrofittable cleaning concept for the printers' Z-axis racks, with supplier work, material choice, printed test parts and a Fusion 360 proof of concept.</li><li>Assembled printer control hardware, validated a new PCB, and helped coordinate the company's relocation.</li></ul>
+        <ul><li>Built PLC-based pressure and flow monitoring for the printers' dosing line on an Omron NX102 with IO-Link and turbine flow sensors. My test protocol showed the pump delivering about 35&nbsp;L/h at a 60&nbsp;L/h setting.</li><li>Developed an electronics-free, retrofittable cleaning concept for the printers' Z-axis racks, with supplier work, material choice, printed test parts and a Fusion 360 proof of concept.</li><li>Assembled printer control hardware, tested a new PCB, and assisted in coordinating the company's relocation.</li></ul>
         <p class="more"><a href="projects/cobod.html">Sheet 02: the internship projects in detail</a></p>
       </div>
     </article>
@@ -123,7 +124,7 @@
   </div>
 </section>
 
-<section class="section">
+<section class="section" id="projects">
   <h2 class="label"><span class="num">03 &nbsp;</span>Projects</h2>
   <div class="cards">
     <a class="card" href="projects/landing-gear.html">
@@ -186,14 +187,14 @@
     <ul class="tags"><li>SolidWorks</li><li>Product development</li><li>Materials selection</li></ul>
   </div>
 </a>
-<a class="card" href="projects/bistable-mechanism.html">
-  <div class="thumb cover"><img src="assets/img/bistable/parts.webp" width="411" height="234" alt="" loading="lazy" decoding="async"></div>
+<a class="card" href="projects/people-counter.html">
+  <div class="thumb drawn" aria-hidden="true"><svg class="diagram" viewBox="0 0 400 300"><rect x="104" y="54" width="22" height="22" fill="var(--accent)" opacity="0.12"/><rect x="128" y="54" width="22" height="22" fill="var(--accent)" opacity="0.12"/><rect x="152" y="54" width="22" height="22" fill="var(--accent)" opacity="0.12"/><rect x="176" y="54" width="22" height="22" fill="var(--accent)" opacity="0.12"/><rect x="200" y="54" width="22" height="22" fill="var(--accent)" opacity="0.12"/><rect x="224" y="54" width="22" height="22" fill="var(--accent)" opacity="0.12"/><rect x="248" y="54" width="22" height="22" fill="var(--accent)" opacity="0.12"/><rect x="272" y="54" width="22" height="22" fill="var(--accent)" opacity="0.12"/><rect x="104" y="78" width="22" height="22" fill="var(--accent)" opacity="0.12"/><rect x="128" y="78" width="22" height="22" fill="var(--accent)" opacity="0.12"/><rect x="152" y="78" width="22" height="22" fill="var(--accent)" opacity="0.12"/><rect x="176" y="78" width="22" height="22" fill="var(--accent)" opacity="0.25"/><rect x="200" y="78" width="22" height="22" fill="var(--accent)" opacity="0.25"/><rect x="224" y="78" width="22" height="22" fill="var(--accent)" opacity="0.12"/><rect x="248" y="78" width="22" height="22" fill="var(--accent)" opacity="0.12"/><rect x="272" y="78" width="22" height="22" fill="var(--accent)" opacity="0.12"/><rect x="104" y="102" width="22" height="22" fill="var(--accent)" opacity="0.12"/><rect x="128" y="102" width="22" height="22" fill="var(--accent)" opacity="0.12"/><rect x="152" y="102" width="22" height="22" fill="var(--accent)" opacity="0.25"/><rect x="176" y="102" width="22" height="22" fill="var(--accent)" opacity="0.50"/><rect x="200" y="102" width="22" height="22" fill="var(--accent)" opacity="0.50"/><rect x="224" y="102" width="22" height="22" fill="var(--accent)" opacity="0.25"/><rect x="248" y="102" width="22" height="22" fill="var(--accent)" opacity="0.12"/><rect x="272" y="102" width="22" height="22" fill="var(--accent)" opacity="0.12"/><rect x="104" y="126" width="22" height="22" fill="var(--accent)" opacity="0.12"/><rect x="128" y="126" width="22" height="22" fill="var(--accent)" opacity="0.25"/><rect x="152" y="126" width="22" height="22" fill="var(--accent)" opacity="0.50"/><rect x="176" y="126" width="22" height="22" fill="var(--accent)" opacity="0.88"/><rect x="200" y="126" width="22" height="22" fill="var(--accent)" opacity="0.88"/><rect x="224" y="126" width="22" height="22" fill="var(--accent)" opacity="0.50"/><rect x="248" y="126" width="22" height="22" fill="var(--accent)" opacity="0.25"/><rect x="272" y="126" width="22" height="22" fill="var(--accent)" opacity="0.12"/><rect x="104" y="150" width="22" height="22" fill="var(--accent)" opacity="0.12"/><rect x="128" y="150" width="22" height="22" fill="var(--accent)" opacity="0.25"/><rect x="152" y="150" width="22" height="22" fill="var(--accent)" opacity="0.50"/><rect x="176" y="150" width="22" height="22" fill="var(--accent)" opacity="1.00"/><rect x="200" y="150" width="22" height="22" fill="var(--accent)" opacity="1.00"/><rect x="224" y="150" width="22" height="22" fill="var(--accent)" opacity="0.50"/><rect x="248" y="150" width="22" height="22" fill="var(--accent)" opacity="0.25"/><rect x="272" y="150" width="22" height="22" fill="var(--accent)" opacity="0.12"/><rect x="104" y="174" width="22" height="22" fill="var(--accent)" opacity="0.12"/><rect x="128" y="174" width="22" height="22" fill="var(--accent)" opacity="0.12"/><rect x="152" y="174" width="22" height="22" fill="var(--accent)" opacity="0.50"/><rect x="176" y="174" width="22" height="22" fill="var(--accent)" opacity="0.88"/><rect x="200" y="174" width="22" height="22" fill="var(--accent)" opacity="0.88"/><rect x="224" y="174" width="22" height="22" fill="var(--accent)" opacity="0.50"/><rect x="248" y="174" width="22" height="22" fill="var(--accent)" opacity="0.12"/><rect x="272" y="174" width="22" height="22" fill="var(--accent)" opacity="0.12"/><rect x="104" y="198" width="22" height="22" fill="var(--accent)" opacity="0.12"/><rect x="128" y="198" width="22" height="22" fill="var(--accent)" opacity="0.12"/><rect x="152" y="198" width="22" height="22" fill="var(--accent)" opacity="0.25"/><rect x="176" y="198" width="22" height="22" fill="var(--accent)" opacity="0.50"/><rect x="200" y="198" width="22" height="22" fill="var(--accent)" opacity="0.50"/><rect x="224" y="198" width="22" height="22" fill="var(--accent)" opacity="0.25"/><rect x="248" y="198" width="22" height="22" fill="var(--accent)" opacity="0.12"/><rect x="272" y="198" width="22" height="22" fill="var(--accent)" opacity="0.12"/><rect x="104" y="222" width="22" height="22" fill="var(--accent)" opacity="0.12"/><rect x="128" y="222" width="22" height="22" fill="var(--accent)" opacity="0.12"/><rect x="152" y="222" width="22" height="22" fill="var(--accent)" opacity="0.12"/><rect x="176" y="222" width="22" height="22" fill="var(--accent)" opacity="0.25"/><rect x="200" y="222" width="22" height="22" fill="var(--accent)" opacity="0.25"/><rect x="224" y="222" width="22" height="22" fill="var(--accent)" opacity="0.12"/><rect x="248" y="222" width="22" height="22" fill="var(--accent)" opacity="0.12"/><rect x="272" y="222" width="22" height="22" fill="var(--accent)" opacity="0.12"/><path class="wire dash" d="M60 150H340"/></svg></div>
   <div class="body">
-    <div class="meta"><span>Sheet 07</span><span>Team of 6</span></div>
-    <p class="kind">Academic</p>
-    <h3>Bistable mechanism</h3>
-    <p>Push-and-twist compliant lock with two unloaded rest positions, kept just under PLA's yield stress.</p>
-    <ul class="tags"><li>Compliant mechanism</li><li>SolidWorks</li><li>3D printing</li></ul>
+    <div class="meta"><span>Sheet 07</span><span>Own project</span></div>
+    <p class="kind">Personal</p>
+    <h3>People counter</h3>
+    <p>Counts people in and out over a line with an ESP32, a time-of-flight sensor, a radar and Python. I chose the sensors and built it up module by module.</p>
+    <ul class="tags"><li>ESP32</li><li>Sensors</li><li>Python</li><li>UART / MQTT</li></ul>
   </div>
 </a>
 <a class="card" href="projects/angle-bracket.html">
@@ -211,16 +212,17 @@
 
 <section class="section">
   <h2 class="label"><span class="num">04 &nbsp;</span>Parts list &middot; other work</h2>
-  <p class="note" style="margin:-8px 0 16px; max-width:70ch">Smaller course and personal projects, listed the way a drawing lists its parts. Most were group work; the team column gives the group size.</p>
+  <p class="note" style="margin:-8px 0 16px; max-width:70ch">Smaller course projects, listed the way a drawing lists its parts. Most were group work; the team column gives the group size.</p>
   <div class="table-wrap">
     <table class="parts">
       <thead><tr><th scope="col">Item</th><th scope="col">Title</th><th scope="col">Discipline</th><th scope="col">Context</th><th scope="col">Team</th><th scope="col">Note</th></tr></thead>
-      <tbody><tr><td>01</td><td class="t">Portable People Counter</td><td data-label="Discipline">Embedded</td><td class="s" data-label="Context">Personal</td><td data-label="Team">Solo</td><td class="s" data-label="Note">ESP32 people counter with time-of-flight and radar sensors and a live view in Python. In progress.</td></tr>
-<tr><td>02</td><td class="t">Pendulum on Moving Cart</td><td data-label="Discipline">Control</td><td class="s" data-label="Context">Course 62677</td><td data-label="Team">3</td><td class="s" data-label="Note">Modelled an inverted pendulum on a cart in Simulink and stabilised it with state feedback, in simulation and on a physical rig.</td></tr>
+      <tbody><tr><td>01</td><td class="t">Pendulum on Moving Cart</td><td data-label="Discipline">Control</td><td class="s" data-label="Context">Course 62677</td><td data-label="Team">3</td><td class="s" data-label="Note">Modelled an inverted pendulum on a cart in Simulink and stabilised it with state feedback, in simulation and on a physical rig.</td></tr>
+<tr><td>02</td><td class="t">Compact Rotary Actuator</td><td data-label="Discipline">Technical drawing</td><td class="s" data-label="Context">Course 62145</td><td data-label="Team">Solo</td><td class="s" data-label="Note">Modelled in SolidWorks with assembly drawing, a 22-item bill of materials, surface finish and tolerances to ISO 2768.</td></tr>
 <tr><td>03</td><td class="t">Drone Lift Measurement Rig</td><td data-label="Discipline">Test rig</td><td class="s" data-label="Context">Course 62146</td><td data-label="Team">5</td><td class="s" data-label="Note">Lever-arm thrust rig that mapped motor lift against electrical power to support propeller choice.</td></tr>
-<tr><td>04</td><td class="t">3-D Scanner Geometry</td><td data-label="Discipline">Kinematics</td><td class="s" data-label="Context">Course 62798</td><td data-label="Team">4</td><td class="s" data-label="Note">Homogeneous transformation matrices to check camera placement on a turntable scanner.</td></tr>
-<tr><td>05</td><td class="t">Deep-Drawing Process Analysis</td><td data-label="Discipline">Manufacturing</td><td class="s" data-label="Context">Course 41787</td><td data-label="Team">Team</td><td class="s" data-label="Note">Tensile and Nakajima tests on steel and aluminium to judge r-values and forming limits.</td></tr>
-<tr><td>06</td><td class="t">DTU Roadrunners PM Framework</td><td data-label="Discipline">Project management</td><td class="s" data-label="Context">Course 63852</td><td data-label="Team">Team</td><td class="s" data-label="Note">Stakeholder map, WBS, risk register and KPIs for the Shell Eco-marathon team; ISO 21500/21502 certificate.</td></tr></tbody>
+<tr><td>04</td><td class="t">Deep-Drawing Process Analysis</td><td data-label="Discipline">Manufacturing</td><td class="s" data-label="Context">Course 41787</td><td data-label="Team">4</td><td class="s" data-label="Note">Tensile and Nakajima tests on steel and aluminium to judge r-values and forming limits.</td></tr>
+<tr><td>05</td><td class="t"><a href="projects/bistable-mechanism.html">Bistable Lock in PLA</a></td><td data-label="Discipline">Plastics</td><td class="s" data-label="Context">Course 62616</td><td data-label="Team">6</td><td class="s" data-label="Note">Push-and-twist lock with a flexible beam, designed to stay just under PLA's yield stress.</td></tr>
+<tr><td>06</td><td class="t">DTU Roadrunners PM Framework</td><td data-label="Discipline">Project management</td><td class="s" data-label="Context">Course 63852</td><td data-label="Team">4</td><td class="s" data-label="Note">Stakeholder map, WBS, risk register and KPIs, with DTU's Shell Eco-marathon team as the case.</td></tr>
+</tbody>
     </table>
   </div>
 </section>
@@ -229,25 +231,29 @@
   <div>
     <h2 class="label"><span class="num">05 &nbsp;</span>Skills</h2>
     <dl class="skills">
-      <dt>Embedded</dt><dd>ESP32, Arduino, KiCad PCB design, Node-RED, sensor integration (IO-Link, time-of-flight, encoders), motor drivers</dd>
-      <dt>Controls</dt><dd>Omron PLC (Sysmac Studio, structured text, ladder), IO-Link, EtherNet/IP, PI/PID control, Beckhoff TwinCAT 3 (course labs)</dd>
+      <dt>Embedded</dt><dd>ESP32 and Arduino (C++), KiCad PCB design, sensor integration (IO-Link, time-of-flight, radar, encoders), motor drivers, Modbus RS-485, Node-RED</dd>
+      <dt>Controls</dt><dd>Omron PLC (Sysmac Studio, structured text, ladder), IO-Link, EtherNet/IP, PI/PID control, Beckhoff TwinCAT 3 and HMI (course labs)</dd>
       <dt>Robotics &amp; UAV</dt><dd>PX4/Pixhawk, MAVLink, Gazebo simulation, UR10, MiR100, Festo MPS</dd>
-      <dt>Test &amp; lab</dt><dd>Test protocol design and systematic fault-finding, calibration against a reference (proving ring, measuring cylinders), hand SMD soldering</dd>
-      <dt>Mechanical</dt><dd>SolidWorks, Fusion 360, 3D-print prototyping, mechanism research, materials selection, sheet-metal forming</dd>
-      <dt>Programming</dt><dd>Python, MATLAB/Simulink, C++ (Arduino/ESP32)</dd>
-      <dt>Certificates</dt><dd>ISO 21500 &amp; ISO 21502 (project management), P-17 welding/thermal cutting</dd>
-      <dt>Languages</dt><dd>Danish (native), English, Arabic</dd>
+      <dt>Test &amp; lab</dt><dd>Requirements and test plans, test protocols, systematic fault-finding, calibration against a reference, oscilloscope and multimeter, hand SMD soldering</dd>
+      <dt>Mechanical</dt><dd>SolidWorks, Fusion 360, technical drawing, 3D-printed prototypes, materials selection, sheet-metal forming</dd>
+      <dt>Programming</dt><dd>Python (incl. OpenCV), MATLAB/Simulink, C++, Excel, Linux and Git (user level)</dd>
+      <dt>Certificates</dt><dd>ISO 21500 &amp; ISO 21502 (project management), &sect; 17 safety course for welding and thermal cutting, CSWA in SolidWorks (in progress)</dd>
+      <dt>Languages</dt><dd>Danish (native), English and Arabic (fluent)</dd>
     </dl>
   </div>
   <div class="edu">
     <h2 class="label">Education</h2>
+    <div class="block">
+      <h3>MSc Autonomous Systems</h3>
+      <p>Technical University of Denmark (DTU) &middot; starting February 2027</p>
+    </div>
     <div class="block">
       <h3>BEng Mechanical Engineering, Mechatronics &amp; Robotics</h3>
       <p>Technical University of Denmark (DTU)</p>
     </div>
     <div class="block">
       <h3>Looking for</h3>
-      <p>Mechatronics, robotics, R&amp;D, product development and system-integration roles in Copenhagen, Zealand or Malm&ouml;, where I work close to the physical system. Available immediately; driver's licence.</p>
+      <p>Student jobs and engineering roles in mechanical design, automation, robotics, test and R&amp;D in Copenhagen, Zealand or Malm&ouml;, where I work close to the physical system. Can start now. Driver's licence (category B).</p>
     </div>
   </div>
 </section>
